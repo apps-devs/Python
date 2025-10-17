@@ -1,0 +1,292 @@
+/*
+Theme Name: Vibrant Health of CO
+Description: Child theme based on Enfold.
+Version: 1.0.3
+Author: 
+Author URI: 
+Template: enfold
+*/
+
+/*--- site wide ---*/
+body div .avia-button { border-bottom-width: 0;}
+
+.avia-button { background-color: #016a39!important; }
+
+.vb_hours td {
+	background: #fff;
+	padding: 3px;
+	color: #444;
+	font-size: 1.2em;
+	border: none!important;
+	}
+
+.vb_form_consultation { }
+
+.vb_block_dark h1, .vb_block_dark h2, .vb_block_dark h3, .vb_block_dark h4, .vb_block_dark h5, .vb_block_dark h6, .vb_block_dark p { color: #fff!important; }
+
+.main_color .avia-slider-testimonials .avia-testimonial-content { background: transparent; }
+.avia-slider-testimonials .avia-testimonial-content { border: none; }
+
+.main_color .avia-testimonial-subtitle {
+	color: #f5d157!important;
+	font-size: 3em;
+	margin-top: 2em;
+	}
+
+.main_color strong.avia-testimonial-name { margin-bottom: 1em; }
+
+@media (max-width: 799.99px) {
+	.vb_hours td { font-size: 1em; }
+	}
+
+.vb_btn_large a span { font-size: 1.5em; font-weight: bold; color: #016a39; }
+.vb_btn_large .avia-button { background-color: #fff!important; }
+.vb_btn_large_default a span { font-size: 1.5em; font-weight: bold; }
+
+.avia_ajax_form p .input_checkbox_label {
+	font-size: .9em!important;
+	line-height: 1.3em;
+	}
+
+/*--- headers and nav ---*/
+.phone-info span { font-size: 14px; }
+
+#top #wrap_all .header_color .av-menu-button-colored > a .avia-menu-text {
+	background-color: #016a39;
+	border-color: #016a39;
+	}
+
+.vb_home_slider { }
+.vb_slider_title { font-size: 28px; }
+
+.av-main-nav > li > a { padding: 0 10px; }
+
+.vb_menu { margin-top: -10px; }
+
+span.vb_menu_break {
+	display: block;
+	line-height: 0;
+	bottom: 55px;
+	position: relative;
+	text-align: center;
+	}
+
+.avia-menu-fx { bottom: 1px; }
+
+.av-main-nav ul { margin-top: -3px; }
+
+@media (max-width: 800px) {
+	span.vb_menu_break {
+		position: inherit!important;
+		margin-left: -75px;
+		margin-top: -10px;
+		margin-bottom: 20px;
+		}
+	}
+
+@media (max-width: 1199.99px) {
+	#top #header .av-main-nav > li > a { font-size: 14px; }
+	.phone-info span { font-size: 13px; }
+  }
+
+@media (max-width: 1099.99px) {
+	#top #header .av-main-nav > li > a { font-size: 13px; }
+	.phone-info span { font-size: 11px; }
+  }
+
+
+@media (max-width: 1049.99px) {
+	#top #header .av-main-nav > li > a { font-size: 12px; }
+  }
+
+@media (max-width: 999.99px) {
+	#top #header .av-main-nav > li > a { font-size: 11px; }
+	.phone-info span { font-size: 10px; }
+	/*.sub-menu { margin-top: 0!important; }*/
+  }
+
+/*--- footer ---*/
+.custom-html-widget td { padding: 0!important; }
+
+.flex_column .widget .widgettitle {
+	text-transform: none;
+	letter-spacing: 0;
+	}
+
+.vb_footer3 p {
+	font-size: 1.1em;
+	}
+
+.vb_footer4 p {
+	font-size: 1.5em;
+	text-align: center;
+	}
+
+.vb_footer4 a:hover {
+	text-decoration: none;
+	}
+
+/*--- slider ---*/
+.caption_right .slideshow_caption .slideshow_inner_caption {
+	background-color: rgba(255,255,255,.75);
+	padding: 15px 25px;
+	border-radius: 10px;
+	}
+
+.caption_framed .slideshow_caption .avia-caption-title, .caption_framed .slideshow_caption .avia-caption-content p { background: transparent!important; }
+
+#top .avia-slideshow-button.avia-color-light {
+	padding: 0 0 0 16px;
+	background-color: transparent!important;
+	}
+
+#top .avia-slideshow-button.avia-color-light a {
+	}
+
+#top .avia-button.avia-color-light {
+	font-size: 14px!important;
+	text-decoration: underline!important;
+	color: #444!important;
+	border: none;
+	text-transform: none;
+	}
+
+@media (max-width: 1199.99px) {
+	.caption_framed .slideshow_caption .avia-caption-title { padding: 0px 15px 5px; }
+	.vb_slider_title { font-size: 21px; }
+	.caption_right .slideshow_caption .slideshow_inner_caption { padding: 5px 5px; }
+	#top .avia-slideshow-button { margin-top: 0; }
+	}
+
+@media (max-width: 1199.99px) {
+	.slideshow_caption { width: 70%; }
+	#top .avia-slideshow-button { left: 35%; }
+	}
+
+@media (max-width: 799.99px) {
+	.slideshow_caption { padding: 0 50px; height: 80%; bottom: 35px; }
+	.vb_slider_title { font-size: 18px; }
+	.avia-caption-content { font-size: 12px; }
+	}
+
+@media (max-width: 599.99px) {
+	.responsive #top .slideshow_caption { display: none; }
+	}
+
+/*--- page styles ---*/
+.team-img-container img { margin: 0; }
+
+#av-layout-grid-1.vb_gridrow_services {
+	max-width: 1310px;
+	display: table;
+	margin: 0 auto;
+	}
+
+@media (max-width: 799.99px) {
+	.vb_header_photo .container { height: 300px!important; }
+	}
+
+@media (max-width: 599.99px) {
+	.page-id-35 .vb_header_photo { background-position: top center!important; }
+	}
+
+/*--- blog ---*/
+#vb_featured_post .slide-image {
+	float: left!important;
+	margin: 25px 50px 25px 75px!important;
+	max-width: 500px;
+	}
+
+#top .avia-content-slider .avia-slideshow-arrows a { top: 50%; }
+
+#vb_featured_post .slide-content {
+	margin: 50px!important;
+	}
+
+#vb_featured_post .slide-entry-title { font-size: 2em; }
+
+.av-masonry-entry .av-masonry-entry-title + .av-masonry-entry-content {
+	height: 75px;
+	line-height: 1.15em;
+	}
+
+#top .main_color .container .av-masonry-load-more {
+	width: 200px;
+	margin-right: auto;
+	margin-left: auto;
+	padding: 10px;
+	background-color: #016a39;
+	color: #fff;
+	}
+
+/*--- review us ---*/
+#ratesc_wrapper {
+	width: 100%;
+	margin: 50px auto;
+	text-align: center;
+	}
+
+#ratesc_wrapper h4 {
+	color: #444!important;
+	font-size: 1.25em;
+	font-weight: normal;
+	text-align: center;
+	}
+
+#ratesc_wrapper p {
+	clear: both;
+	text-align: center;
+	color: #444;
+	font-size: 1em;
+	}
+
+#ratesc_wrapper .ratestars {
+	margin: 25px auto;
+	}
+
+#ratesc_wrapper button {
+	width: 150px;
+	margin: 0 auto;
+	padding: 16px 20px;
+	background-color: #016a39;
+	border: none;
+	border-radius: 0;
+	color: #fff;
+	font-size: 1.25em;
+	text-decoration: none;
+	}
+
+#ratesc_wrapper button:hover {
+	background-color: #20ac6f;
+	text-decoration: none;
+	}
+
+#ratesc_wrapper a.button {
+	display: inline-block;
+	width: 150px;
+	margin: 25px 10px;
+	padding: 8px 10px;
+	background: #016a39;
+	border: none;
+	border-radius: 0;
+	color: #fff;
+	font-size: 1.25em;
+	text-decoration: none;
+	}
+
+#ratesc_wrapper a.button:hover {
+	background: #20ac6f;
+	text-decoration: none;
+	}
+
+p.ratesc_step {
+	font-size: 1.25em!important;
+	color: #7744b6!important;
+	}
+
+p.ratesc_step strong {
+	font-size: 1.25em!important;
+	color: #7744b6!important;
+	}
+
+.ratesc_form { margin-top: 25px; }
